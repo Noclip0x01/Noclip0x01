@@ -4,7 +4,7 @@
 
 **Modding games, reverse engineering binaries, and building low-level tools.**
 
-[![GitHub](https://shields.io)](https://github.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Noclip0x01-181717?logo=github&logoColor=white)](https://github.com/Noclip0x01)
 
 </div>
 
@@ -19,22 +19,22 @@
 ### 🧰 Languages & Dev Tools
 <div align="center">
 
-![C#](https://shields.io)
-![C++](https://shields.io)
-![Rust](https://shields.io)
-![TypeScript](https://shields.io)
-![Visual Studio](https://shields.io)
-![Git](https://shields.io)
+![C#](https://img.shields.io/badge/C%23-512BD4?logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?logo=visualstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 </div>
 
 ### 🔬 Reverse Engineering & Analysis
 <div align="center">
 
-![Ghidra](https://shields.io)
-![IDA Pro](https://shields.io)
-![x64dbg](https://shields.io)
-![ImHex](https://shields.io)
+![Ghidra](https://img.shields.io/badge/Ghidra-CC0000)
+![IDA Pro](https://img.shields.io/badge/IDA%20Pro-663399)
+![x64dbg](https://img.shields.io/badge/x64dbg-3C3C3C)
+![ImHex](https://img.shields.io/badge/ImHex-1A1A1A)
 
 </div>
 
@@ -45,15 +45,15 @@
 
 ### 📊 GitHub Activity
 <div align="center">
-  <img height="180em" src="https://vercel.app" alt="Noclip0x01's GitHub stats" />
-  <img height="180em" src="https://vercel.app" alt="Noclip0x01's Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Noclip0x01&show_icons=true&theme=transparent" alt="Noclip0x01's GitHub stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noclip0x01&layout=compact&theme=transparent" alt="Noclip0x01's Top Languages" />
 </div>
 
 ### 🐍 Contribution Snake
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-    <img alt="github-snake" src="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Noclip0x01/Noclip0x01/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Noclip0x01/Noclip0x01/output/github-contribution-grid-snake.svg" />
+    <img alt="Noclip0x01's contribution snake" src="https://raw.githubusercontent.com/Noclip0x01/Noclip0x01/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
