@@ -45,8 +45,11 @@
 
 ### 📊 GitHub Activity
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Noclip0x01&show_icons=true&theme=transparent" alt="Noclip0x01's GitHub stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noclip0x01&layout=compact&theme=transparent" alt="Noclip0x01's Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Noclip0x01&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Noclip0x01&theme=github" />
+    <img alt="Noclip0x01's GitHub contribution activity" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Noclip0x01&theme=github" />
+  </picture>
 </div>
 
 ### 🐍 Contribution Snake
